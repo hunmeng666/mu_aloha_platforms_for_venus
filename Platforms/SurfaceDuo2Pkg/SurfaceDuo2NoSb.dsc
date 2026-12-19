@@ -67,7 +67,7 @@
 
 [PcdsFixedAtBuild.common]
   # Platform-specific
-  gArmTokenSpaceGuid.PcdSystemMemorySize|0x300000000        # 12GB Size
+  gArmTokenSpaceGuid.PcdSystemMemorySize|0x200000000        # 8GB Size
 
   gAndromedaPkgTokenSpaceGuid.PcdABLProduct|"surfaceduo2"
 
