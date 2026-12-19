@@ -914,14 +914,7 @@ SmBiosTableDxeInitialize(
 
   // Get SystemMemorySize
   SystemMemorySize = FixedPcdGet64(PcdSystemMemorySize);
-  {
-    UINT64 PartitionMemorySize = 0;
-    if (!EFI_ERROR (GetSystemMemorySize(&PartitionMemorySize)) &&
-        (PartitionMemorySize != 0) &&
-        (PartitionMemorySize < SystemMemorySize)) {
-      SystemMemorySize = PartitionMemorySize;
-    }
-  }
+  GetSystemMemorySize(&SystemMemorySize);
 
   BIOSInfoUpdateSmbiosType0();
   SysInfoUpdateSmbiosType1(
